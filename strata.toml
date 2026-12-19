@@ -1,0 +1,21 @@
+# Dystopian Vaporware 2177 — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Dystopian Vaporware 2177" in Strata's Your Themes library.
+
+[[themes]]
+id = "dystopian-vaporware-2177"
+name = "Dystopian Vaporware 2177"
+background = "#0e1015"
+surface = "#090a0e"
+text = "#ced4e0"
+accent = "#2ed8d8"
+danger = "#e8486e"
+muted = "#232732"
+highlight = "#2e1d36"
+border = "#232732"
+dim_text = "#687082"
+syntax_keyword = "#d948b8"
+syntax_string = "#5cd645"
+syntax_constant = "#f2cf3d"
+syntax_type = "#5ef2f2"
+syntax_preprocessor = "#75a4ff"

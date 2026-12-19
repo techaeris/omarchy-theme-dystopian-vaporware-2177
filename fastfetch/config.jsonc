@@ -1,0 +1,113 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/dystopian-2177.txt",
+    "color": {
+      "1": "38;2;240;244;250",
+      "2": "38;2;46;216;216",
+      "3": "38;2;217;72;184",
+      "4": "38;2;92;214;69",
+      "5": "38;2;242;207;61",
+      "6": "38;2;104;112;130"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;240;244;250mDystopian Vaporware 2177\u001b[0m \u001b[38;2;46;216;216m//\u001b[0m \u001b[38;2;217;72;184mWet Asphalt\u001b[0m \u001b[38;2;92;214;69m&\u001b[0m \u001b[38;2;242;207;61mNeon\u001b[0m \u001b[38;2;46;216;216m◈\u001b[0m \u001b[38;2;104;112;130mbuilt by TECHAERIS\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;46;216;216m───────────────────\u001b[38;2;217;72;184m─────────────────────\u001b[38;2;92;214;69m───────────────────\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Node    ",
+      "keyColor": "38;2;240;244;250",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 OS      ",
+      "keyColor": "38;2;46;216;216"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;94;242;242"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime  ",
+      "keyColor": "38;2;92;214;69"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Packages",
+      "keyColor": "38;2;242;207;61"
+    },
+    {
+      "type": "wm",
+      "key": " WM      ",
+      "keyColor": "38;2;217;72;184"
+    },
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyColor": "38;2;245;108;216"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;77;136;255"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU     ",
+      "keyColor": "38;2;232;72;110",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " GPU     ",
+      "keyColor": "38;2;255;110;145",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Display ",
+      "keyColor": "38;2;46;216;216"
+    },
+    {
+      "type": "memory",
+      "key": " Memory  ",
+      "keyColor": "38;2;242;207;61"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Disk    ",
+      "keyColor": "38;2;92;214;69",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;35;39;50m───────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}

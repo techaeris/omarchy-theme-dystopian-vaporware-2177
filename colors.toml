@@ -1,0 +1,77 @@
+# Dystopian Vaporware 2177 (`dystopian-vaporware-2177`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Wet Asphalt & High-Voltage Neon:
+# Surfaces: Wet Asphalt (#0e1015), Deep Alley Shadow (#090a0e),
+#           Neon Haze Violet (#2e1d36), Weathered Concrete (#232732)
+# Typography: Rain Mist (#ced4e0), Fluorescent White (#f0f4fa), Damp Slate (#687082)
+# High-Voltage Neon: Electric Aqua Tube (#2ed8d8 / #5ef2f2), Hot Vapor Magenta (#d948b8 / #f56cd8),
+#                    Acid Matrix Green (#5cd645 / #7ef065), Sodium Street Yellow (#f2cf3d / #ffe066),
+#                    Skyline Searchlight Blue (#4d88ff / #75a4ff), Rose-Crimson Neon (#e8486e / #ff6e91)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#2ed8d8"
+accent_secondary = "#d948b8"
+icon_mark = "#2ed8d8"
+cursor = "#f0f4fa"
+selection = "#2e1d36"
+selection_background = "#2e1d36"
+selection_foreground = "#f0f4fa"
+muted = "#687082"
+
+# Boot Splash & Login Accents
+splash_accent = "#2ed8d8"
+splash_foreground = "#f0f4fa"
+
+# Backgrounds (Wet Asphalt, Deep Alley Shadow & Weathered Concrete)
+background = "#0e1015"
+dark_surface = "#090a0e"
+dark_background = "#090a0e"
+darker_background = "#06070a"
+lighter_background = "#232732"
+
+# Foregrounds (Rain Mist, Fluorescent White & Damp Slate)
+foreground = "#ced4e0"
+dark_foreground = "#687082"
+light_foreground = "#dfe5f0"
+bright_foreground = "#f0f4fa"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Cyber-Neon: Cyan -> Magenta -> Acid Green at 45deg)
+hyprland_active_border = "rgba(2ed8d8ee) rgba(d948b8ee) rgba(5cd645ee) 45deg"
+hyprland_inactive_border = "rgba(232732cc)"
+
+# Semantic Colors (High-Voltage Neon — WCAG contrast verified on #0e1015)
+red = "#e8486e"
+green = "#5cd645"
+yellow = "#f2cf3d"
+orange = "#f08a3c"
+blue = "#4d88ff"
+magenta = "#d948b8"
+cyan = "#2ed8d8"
+brown = "#9e6b54"
+
+bright_red = "#ff6e91"
+bright_green = "#7ef065"
+bright_yellow = "#ffe066"
+bright_blue = "#75a4ff"
+bright_magenta = "#f56cd8"
+bright_cyan = "#5ef2f2"
+
+# Standard 16-Color ANSI Palette
+color0 = "#0e1015"
+color1 = "#e8486e"
+color2 = "#5cd645"
+color3 = "#f2cf3d"
+color4 = "#4d88ff"
+color5 = "#d948b8"
+color6 = "#2ed8d8"
+color7 = "#ced4e0"
+color8 = "#232732"
+color9 = "#ff6e91"
+color10 = "#7ef065"
+color11 = "#ffe066"
+color12 = "#75a4ff"
+color13 = "#f56cd8"
+color14 = "#5ef2f2"
+color15 = "#f0f4fa"

@@ -1,0 +1,14 @@
+/* Dystopian Vaporware 2177 — Waybar Palette */
+@define-color background #0e1015;
+@define-color surface #090a0e;
+@define-color foreground #ced4e0;
+@define-color bright_foreground #f0f4fa;
+@define-color accent #2ed8d8;
+@define-color accent_secondary #d948b8;
+@define-color acid_green #5cd645;
+@define-color sodium_yellow #f2cf3d;
+@define-color skyline_blue #4d88ff;
+@define-color selection #2e1d36;
+@define-color muted #687082;
+@define-color critical #e8486e;
+@define-color border #232732;

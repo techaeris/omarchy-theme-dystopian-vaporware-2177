@@ -1,0 +1,55 @@
+/* Dystopian Vaporware 2177 — GTK 3 & GTK 4 Wet Asphalt & High-Voltage Neon Palette */
+@define-color background #0e1015;
+@define-color surface #090a0e;
+@define-color selection_violet #2e1d36;
+@define-color raised_surface #232732;
+@define-color foreground #ced4e0;
+@define-color bright_foreground #f0f4fa;
+@define-color damp_slate #687082;
+@define-color electric_aqua #2ed8d8;
+@define-color bright_aqua #5ef2f2;
+@define-color vapor_magenta #d948b8;
+@define-color bright_magenta #f56cd8;
+@define-color acid_green #5cd645;
+@define-color bright_green #7ef065;
+@define-color sodium_yellow #f2cf3d;
+@define-color skyline_blue #4d88ff;
+@define-color rose_crimson #e8486e;
+@define-color bright_crimson #ff6e91;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.88);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @electric_aqua;
+@define-color accent_fg_color @background;
+@define-color accent_color @bright_aqua;
+@define-color destructive_bg_color @rose_crimson;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @acid_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @sodium_yellow;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_crimson;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_violet;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @damp_slate;
+@define-color borders alpha(@raised_surface, 0.88);

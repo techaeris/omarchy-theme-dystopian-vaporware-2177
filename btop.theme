@@ -1,0 +1,98 @@
+# Dystopian Vaporware 2177 — btop Theme
+# Wet Asphalt (#0e1015), Deep Alley Shadow (#090a0e),
+# Electric Aqua Tube (#2ed8d8), Hot Vapor Magenta (#d948b8), Acid Matrix Green (#5cd645),
+# and Sodium Street Yellow (#f2cf3d).
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#0e1015"
+
+# Main text color
+theme[main_fg]="#ced4e0"
+
+# Title color for boxes
+theme[title]="#f0f4fa"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#5ef2f2"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2e1d36"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f0f4fa"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#687082"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#ced4e0"
+
+# Background color of the percentage meters
+theme[meter_bg]="#232732"
+
+# Misc colors for processes box
+theme[proc_misc]="#f56cd8"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#2ed8d8"
+theme[mem_box]="#d948b8"
+theme[net_box]="#5cd645"
+theme[proc_box]="#f2cf3d"
+
+# Box divider line and small boxes line color
+theme[div_line]="#232732"
+
+# Temperature graph color (Electric Aqua -> Sodium Street Yellow -> Rose-Crimson Neon)
+theme[temp_start]="#2ed8d8"
+theme[temp_mid]="#f2cf3d"
+theme[temp_end]="#e8486e"
+
+# CPU graph colors (Electric Aqua -> Skyline Blue -> Hot Vapor Magenta)
+theme[cpu_start]="#2ed8d8"
+theme[cpu_mid]="#4d88ff"
+theme[cpu_end]="#d948b8"
+
+# Mem/Disk free meter
+theme[free_start]="#2ed8d8"
+theme[free_mid]="#5cd645"
+theme[free_end]="#7ef065"
+
+# Mem/Disk cached meter
+theme[cached_start]="#2ed8d8"
+theme[cached_mid]="#4d88ff"
+theme[cached_end]="#75a4ff"
+
+# Mem/Disk available meter
+theme[available_start]="#5ef2f2"
+theme[available_mid]="#5cd645"
+theme[available_end]="#f2cf3d"
+
+# Mem/Disk used meter (Sodium Street Yellow -> Hot Vapor Magenta -> Rose-Crimson Neon)
+theme[used_start]="#f2cf3d"
+theme[used_mid]="#d948b8"
+theme[used_end]="#ff6e91"
+
+# Download graph colors (Electric Aqua -> Bright Aqua -> Acid Matrix Green)
+theme[download_start]="#2ed8d8"
+theme[download_mid]="#5ef2f2"
+theme[download_end]="#5cd645"
+
+# Upload graph colors (Skyline Blue -> Hot Vapor Magenta -> Bright Magenta)
+theme[upload_start]="#4d88ff"
+theme[upload_mid]="#d948b8"
+theme[upload_end]="#f56cd8"
+
+# Process box color gradient
+theme[process_start]="#2ed8d8"
+theme[process_mid]="#d948b8"
+theme[process_end]="#e8486e"
+
+# Graph gradient colors (Wet Asphalt -> High-Voltage Neon spectrum)
+theme[gradient_color_0]="#0e1015"
+theme[gradient_color_1]="#090a0e"
+theme[gradient_color_2]="#2e1d36"
+theme[gradient_color_3]="#232732"
+theme[gradient_color_4]="#4d88ff"
+theme[gradient_color_5]="#2ed8d8"
+theme[gradient_color_6]="#d948b8"
+theme[gradient_color_7]="#5cd645"

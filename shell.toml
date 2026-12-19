@@ -1,0 +1,127 @@
+# Dystopian Vaporware 2177 — Omarchy 4.6 Shell Theme
+# Wet Asphalt (#0e1015) & Deep Alley Shadow (#090a0e) surfaces,
+# Rain Mist (#ced4e0) & Fluorescent White (#f0f4fa) typography, Neon Haze Violet (#2e1d36)
+# selection, Weathered Concrete (#232732) framing, and Cyber-Neon accents (#2ed8d8 / #d948b8 / #5cd645).
+
+[bar]
+background       = "#0e1015"
+background-alpha = 0.94
+text             = "#ced4e0"
+active           = "#2ed8d8"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(2ed8d8ee) rgba(d948b8ee) rgba(5cd645ee) 45deg"
+active-border-foreground = "rgba(2ed8d8ee) rgba(d948b8dd) 45deg"
+
+[controls]
+normal-color        = "#ced4e0"
+normal-fill-alpha   = 0.05
+normal-border       = "#232732"
+normal-border-width = 1
+normal-border-alpha = 0.78
+
+hover-cursor-color        = "#f0f4fa"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#2ed8d8"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#2ed8d8"
+focus-fill-alpha   = 0.16
+focus-border       = "#2ed8d8"
+focus-border-width = 1
+focus-border-alpha = 0.88
+
+selected-color        = "#2e1d36"
+selected-fill-alpha   = 0.86
+selected-border       = "#d948b8"
+selected-border-width = 1
+selected-border-alpha = 0.92
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#090a0e"
+background-alpha = 0.96
+text             = "#ced4e0"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#090a0e"
+background-alpha = 0.97
+text             = "#f0f4fa"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#090a0e"
+background-alpha = 0.96
+text             = "#ced4e0"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#2ed8d8"
+
+[launcher]
+background                = "#0e1015"
+background-alpha          = 0.96
+text                      = "#ced4e0"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#06070a"
+scrim-alpha               = 0.74
+selected-background       = "#2e1d36"
+selected-background-alpha = 0.90
+selected-text             = "#f0f4fa"
+selected-border           = "#2ed8d8"
+selected-border-alpha     = 0.92
+
+[menu]
+background                = "#0e1015"
+background-alpha          = 0.96
+text                      = "#ced4e0"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#06070a"
+scrim-alpha               = 0.74
+selected-background       = "#2e1d36"
+selected-background-alpha = 0.90
+selected-text             = "#f0f4fa"
+selected-border           = "#d948b8"
+selected-border-alpha     = 0.90
+
+[polkit]
+background       = "#090a0e"
+background-alpha = 0.98
+text             = "#ced4e0"
+text-error       = "#ff6e91"
+border           = "hyprland.active-border"
+border-error     = "#e8486e"
+border-alpha     = 1.0
+scrim            = "#06070a"
+scrim-alpha      = 0.78
+accent           = "#2ed8d8"
+
+[lock]
+background       = "#0e1015"
+background-alpha = 0.92
+text             = "#f0f4fa"
+placeholder      = "#687082"
+text-error       = "#ff6e91"
+border           = "rgba(2ed8d8cc) rgba(d948b8ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#e8486e"
+border-alpha     = 1.0
+selection        = "#2ed8d8"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#ced4e0"
+selected-border         = "#2ed8d8"
+selected-border-alpha   = 1.0
+unselected-border       = "#232732"
+unselected-border-alpha = 0.65
