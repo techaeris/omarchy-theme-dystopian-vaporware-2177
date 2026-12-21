@@ -211,6 +211,14 @@ cd omarchy-theme-dystopian-vaporware-2177
 omarchy-theme-set dystopian-vaporware-2177
 ```
 
+### Using Tern?
+
+This theme works automatically with **[Omarchy for Tern](https://github.com/acrogenesis/tern-omarchy)** by [@acrogenesis](https://github.com/acrogenesis). Install the plugin once inside Tern and it will sync your tabs, sidebar, cursor, selection, and all 16 ANSI colors live whenever you switch Omarchy themes:
+
+```bash
+tern plugin install github.com/acrogenesis/tern-omarchy
+```
+
 ---
 
 ## License & Original Artwork
