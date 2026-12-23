@@ -1,0 +1,44 @@
+# Dystopian Vaporware 2177 — Starship Prompt
+# Minimal prompt mapped to the Dystopian Vaporware 2177 palette
+# Palette: Base (#0E1015) | Border (#232732) | Muted (#687082) |
+#          Foreground (#CED4E0) | Accent (#2ED8D8) | Critical (#E8486E)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #2ED8D8)"
+error_symbol = "[❯](dimmed #687082)"
+
+[directory]
+style = "#687082"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #687082"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#E8486E"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#CED4E0"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#CED4E0"
+modified = "[●](#2ED8D8) "
+untracked = "[?](#2ED8D8) "
+deleted = "[×](#E8486E) "
+conflicted = "[!](#E8486E bold) "
+staged = "[+](#CED4E0) "
+renamed = "[»](#CED4E0) "
+ahead = "[⇡${count}](#CED4E0) "
+behind = "[⇣${count}](#687082) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#2ED8D8) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#687082) "
